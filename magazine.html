@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f6ed"><title>Gallery &amp; Magazine — PM Shri High School Sirah</title><link rel="stylesheet" href="pages.css"><meta name="description" content="Browse photos from PM Shri High School Sirah and read the five-page school magazine in an interactive book preview.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Gallery & Magazine | PM Shri High School Sirah">
+<meta property="og:description" content="Browse photos from PM Shri High School Sirah and read the five-page school magazine in an interactive book preview.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/pm-shri-logo.png">
+</head>
+<body><div class="topline"></div><header><div class="wrap"><div class="mast"><a class="mark" href="index.html">PM Shri High School Sirah<small>Sirah · Udhampur</small></a><img class="school-logo" src="assets/pm-shri-logo.png" alt="PM SHRI logo" width="217" height="96" decoding="async"><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button></div><nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">Contact</a><a href="notice-board.html">Notices</a><a href="magazine.html" aria-current="page">Gallery &amp; Magazine</a><a href="login.html">Login</a></nav></div></header>
+<main class="wrap">
+<section class="pageintro"><div class="eyebrow">Photos and stories</div><h1>Gallery &amp; Magazine</h1><p class="lead">Browse school photos or open the magazine as a full-screen book.</p></section>
+<section class="gallery-section" aria-labelledby="gallery-title"><div class="section-heading"><div><div class="eyebrow">From school life</div><h2 id="gallery-title">Photo gallery</h2></div></div><div class="gallery" id="photo-gallery"></div></section>
+<section class="book-section" aria-labelledby="book-title"><div class="book-heading"><div><div class="eyebrow">Five-page school magazine</div><h2 id="book-title">Sirah School Stories</h2><p>Open the book to view every page full-screen, or download the PDF.</p></div></div><div class="book-launch"><img class="book-cover-preview" src="assets/magazine-page-1.webp" alt="Cover of Sirah School Stories" width="910" height="1287" loading="lazy" decoding="async"><div class="book-launch-copy"><p>Turn pages with the arrows or keyboard. On a phone, the book fits one page at a time; on a larger screen it opens as a two-page spread.</p><button id="open-book" class="cta" type="button">Open full-screen book</button><a class="cta cta-light" href="sirah-school-magazine.pdf" download>Download magazine PDF ↓</a><p class="standalone-link"><a href="magazine-preview.html">If the book does not open here, use the standalone preview.</a></p></div></div></section>
+<p class="hint">This is a school magazine concept, not an official prospectus. Captions describe visible photo content.</p>
+</main>
+<div class="reader-overlay" id="reader-overlay" hidden role="dialog" aria-modal="true" aria-label="Full-screen Sirah School Stories magazine">
+  <div class="reader-toolbar"><button id="reader-close" type="button">Close ✕</button><span>PM Shri High School Sirah</span><a href="sirah-school-magazine.pdf" download>Download PDF ↓</a></div>
+  <div class="reader-stage"><div class="reader-book" id="reader-book" aria-label="Swipe left or right to turn the magazine pages"><div class="reader-spread" id="reader-spread"><div class="reader-page reader-left"><img id="reader-left-img" alt="Left magazine page"></div><div class="reader-page reader-right"><img id="reader-right-img" alt="Right magazine page"></div><div class="reader-flip" id="reader-flip"><div class="reader-flip-face reader-flip-front"><img id="reader-flip-front-img" alt="Page turning"></div><div class="reader-flip-face reader-flip-back"><img id="reader-flip-back-img" alt="Back of turning page"></div></div></div></div></div>
+  <div class="reader-progress"><label class="visually-hidden" for="reader-slider">Magazine pages</label><input id="reader-slider" type="range" min="0" max="4" value="0" step="1" aria-label="Magazine page position"><span id="reader-slider-value">Cover</span></div>
+  <div class="reader-controls" aria-label="Magazine page controls"><button id="reader-prev" type="button" aria-label="Previous page">Prev</button><span id="reader-count" aria-live="polite">Cover · Page 1 of 5</span><button id="reader-next" type="button" aria-label="Next page">Next</button><button id="reader-restart" type="button">Restart</button><button id="reader-sound" type="button" aria-pressed="false">Sound: Off</button></div>
+  <p class="reader-help">Swipe across the book or drag the slider to turn pages. Use the controls or arrow keys too. Press Escape or Close to leave.</p>
+</div>
+<footer class="wrap"><span>PM Shri High School Sirah · District Udhampur</span></footer><script defer src="supabase-config.js"></script><script defer src="backend.js"></script><script defer src="site.js"></script><script defer src="pages.js"></script><script defer src="menu.js"></script><script defer src="book.js"></script></body></html>
